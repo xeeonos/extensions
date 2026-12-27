@@ -111,7 +111,8 @@ q() { pacman --root "$root" --dbpath "$root/var/lib/pacman" -Q "$@"; }
 q > "$out/packages.txt"
 {
     echo "glibc=$(q glibc | cut -d' ' -f2)"
-    echo "libstdcxx=$(q gcc-libs 2>/dev/null | cut -d' ' -f2)"
+    # libstdc++ is its own package since Arch split gcc-libs (December 2026).
+    echo "libstdcxx=$( (q libstdc++ || q gcc-libs) 2>/dev/null | cut -d' ' -f2)"
     # The application: its AUR package, if it has one (the snapshot's
     # packages may be only for its icon or its libraries).
     if [[ ${#aur_names[@]} -gt 0 ]]; then
