@@ -116,7 +116,7 @@ successive di xapp aggiungono funzioni senza cambiare il formato.
 | `host_contract` | versione del [contratto con il sistema](#9-il-contratto-con-il-sistema) che serve (`1`) |
 | `gpu` | `host` (driver del sistema, predefinito) o `bundled` (driver propri) |
 | `user_namespaces` | l'app fa una sandbox propria dentro la nostra (Chromium, Electron, WebKitGTK, Qt WebEngine): deciso da `xapp build`, sezione 8 |
-| `glibc`, `libstdcxx` | versioni di glibc e gcc-libs dell'immagine |
+| `glibc`, `libstdcxx` | versioni di glibc e libstdc++ (prima gcc-libs) dell'immagine |
 | `capabilities` | quello che serve all'app per funzionare (oggi solo `x11`): deciso da `xapp build`, mai chiesto, sezione 10 |
 | `permissions` | i permessi che l'app **può** chiedere, ognuno con il motivo: `[{"id": "camera", "reason": "Per le videochiamate"}]` |
 | `mime_types` | tipi di file che apre |
