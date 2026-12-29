@@ -44,7 +44,7 @@ fn summary(what: &What) -> (String, String, String) {
     match what {
         What::Nothing => (
             tr("Share"),
-            tr("Nothing chosen yet"),
+            tr("Nothing selected yet"),
             tr("Add files, a folder or a text with +, or drag them here"),
         ),
         What::Text(t) => {
@@ -126,7 +126,7 @@ impl Ui {
             What::Nothing => {
                 let b = util::circle_icon("xshare-share-symbolic", 64, "device");
                 self.thumbs.append(&b);
-                self.name.set_text(&tr("Nothing chosen yet"));
+                self.name.set_text(&tr("Nothing selected yet"));
                 self.hint.set_text(&detail);
                 self.hint.remove_css_class("mono");
             }
@@ -618,7 +618,7 @@ async fn send(ui: Rc<Ui>, device: Value, pin: Option<String>) {
         _ => util::error(
             &ui.window,
             &tr("Cannot Send to {alias}").replace("{alias}", &alias.to_string()),
-            m["error"].as_str().unwrap_or(&tr("Something went wrong.")),
+            m["error"].as_str().unwrap_or(&tr("An error occurred.")),
         ),
     }
 }

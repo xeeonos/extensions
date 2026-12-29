@@ -50,7 +50,7 @@ msgstr ""
 msgid "Waiting for {peer}"
 msgstr ""
 
-msgid "{files} · they need to accept on their device"
+msgid "{files} · waiting for confirmation on the other device"
 msgstr ""
 
 msgid "Sending to {peer}"
@@ -162,7 +162,7 @@ msgstr ""
 msgid "Trust This Device"
 msgstr ""
 
-msgid "What it sends is saved right away"
+msgid "Files from this device are saved without asking"
 msgstr ""
 
 msgid "Add"
@@ -171,7 +171,7 @@ msgstr ""
 msgid "Add a Trusted Device"
 msgstr ""
 
-msgid "What a trusted device sends is saved right away, without a question. Trust only your own devices."
+msgid "Files from a trusted device are saved without asking. Only add devices that belong to you."
 msgstr ""
 
 msgid "Looking for devices nearby…"
@@ -231,7 +231,7 @@ msgstr ""
 msgid "Clear the History?"
 msgstr ""
 
-msgid "The files stay where they are; only this list is cleared."
+msgid "The files are not deleted. Only this list is cleared."
 msgstr ""
 
 msgid "Text"
@@ -318,7 +318,7 @@ msgstr ""
 msgid "Ask for a PIN to Receive"
 msgstr ""
 
-msgid "Who sends you something must enter it"
+msgid "Anyone sending you files must enter it"
 msgstr ""
 
 msgid "Change"
@@ -327,7 +327,7 @@ msgstr ""
 msgid "Trusted Devices"
 msgstr ""
 
-msgid "What they send is saved right away in the folder above, without a question or PIN."
+msgid "Files from these devices are saved in the folder above without asking for confirmation or a PIN."
 msgstr ""
 
 msgid "Cannot Add the Device"
@@ -336,10 +336,10 @@ msgstr ""
 msgid "Advanced"
 msgstr ""
 
-msgid "Also Search Address by Address"
+msgid "Scan Every Address on the Network"
 msgstr ""
 
-msgid "If the network blocks automatic discovery"
+msgid "Use this if the network blocks automatic discovery"
 msgstr ""
 
 msgid "No trusted devices yet"
@@ -348,7 +348,7 @@ msgstr ""
 msgid "Add one with +, or accept a request with “Trust this device”"
 msgstr ""
 
-msgid "{address}, added by hand"
+msgid "{address}, added manually"
 msgstr ""
 
 msgid "Remove"
@@ -360,7 +360,7 @@ msgstr ""
 msgid "Nothing Waiting"
 msgstr ""
 
-msgid "This request was already answered, or it ran out of time."
+msgid "This request has already been answered or has expired."
 msgstr ""
 
 msgid "Wants to download what you share via link · {size}"
@@ -369,13 +369,13 @@ msgstr ""
 msgid "Wants to send you {files} · {size}"
 msgstr ""
 
-msgid "Trust this device (next time, save right away)"
+msgid "Trust this device (save its files without asking next time)"
 msgstr ""
 
 msgid "Share"
 msgstr ""
 
-msgid "Nothing chosen yet"
+msgid "Nothing selected yet"
 msgstr ""
 
 msgid "Add files, a folder or a text with +, or drag them here"
@@ -450,7 +450,7 @@ msgstr ""
 msgid "Cannot Send to {alias}"
 msgstr ""
 
-msgid "Something went wrong."
+msgid "An error occurred."
 msgstr ""
 
 msgid "{name} added"
