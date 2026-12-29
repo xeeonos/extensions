@@ -125,7 +125,7 @@ pub async fn add_device(parent: &impl IsA<gtk::Widget>, trusting: bool) -> Optio
     port.add_css_class("mono");
     let trust = adw::SwitchRow::builder()
         .title(tr("Trust This Device"))
-        .subtitle(tr("What it sends is saved right away"))
+        .subtitle(tr("Files from this device are saved without asking"))
         .active(trusting)
         .build();
     list.append(&ip);
@@ -170,7 +170,7 @@ pub async fn pick_trusted(parent: &impl IsA<gtk::Widget>, trusted: &[String]) ->
     let d = adw::AlertDialog::new(
         Some(&tr("Add a Trusted Device")),
         Some(&tr(
-            "What a trusted device sends is saved right away, without a question. Trust only your own devices.",
+            "Files from a trusted device are saved without asking. Only add devices that belong to you.",
         )),
     );
     let list = gtk::ListBox::new();

@@ -242,9 +242,7 @@ pub fn open(app: &adw::Application, parent: Option<&gtk::Window>) {
             glib::spawn_future_local(async move {
                 let d = adw::AlertDialog::new(
                     Some(&tr("Clear the History?")),
-                    Some(&tr(
-                        "The files stay where they are; only this list is cleared.",
-                    )),
+                    Some(&tr("The files are not deleted. Only this list is cleared.")),
                 );
                 d.add_response("cancel", &tr("Cancel"));
                 d.add_response("clear", &tr("Clear"));

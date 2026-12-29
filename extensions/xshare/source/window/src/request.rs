@@ -44,9 +44,7 @@ pub fn open(app: &adw::Application, id: u64) {
                 let page = adw::StatusPage::builder()
                     .icon_name("xshare-share-symbolic")
                     .title(tr("Nothing Waiting"))
-                    .description(tr(
-                        "This request was already answered, or it ran out of time.",
-                    ))
+                    .description(tr("This request has already been answered or has expired."))
                     .vexpand(true)
                     .build();
                 body.append(&page);
@@ -123,7 +121,9 @@ fn fill(window: &adw::ApplicationWindow, body: &gtk::Box, r: Value) {
     let trust = gtk::Switch::new();
     trust.set_valign(gtk::Align::Center);
     trust_box.append(&trust);
-    let tl = gtk::Label::new(Some(&tr("Trust this device (next time, save right away)")));
+    let tl = gtk::Label::new(Some(&tr(
+        "Trust this device (save its files without asking next time)",
+    )));
     tl.set_xalign(0.0);
     tl.set_wrap(true);
     trust_box.append(&tl);
