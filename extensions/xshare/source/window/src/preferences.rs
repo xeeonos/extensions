@@ -133,7 +133,7 @@ fn fill(dialog: &adw::PreferencesDialog, s: Value) {
         .build();
     let pin_on = adw::SwitchRow::builder()
         .title(tr("Ask for a PIN to Receive"))
-        .subtitle(tr("Who sends you something must enter it"))
+        .subtitle(tr("Anyone sending you files must enter it"))
         .active(s["pin"] == true)
         .build();
     let pin_row = adw::ActionRow::builder().title("PIN").build();
@@ -213,7 +213,7 @@ fn fill(dialog: &adw::PreferencesDialog, s: Value) {
     let trusted = adw::PreferencesGroup::builder()
         .title(tr("Trusted Devices"))
         .description(tr(
-            "What they send is saved right away in the folder above, without a question or PIN.",
+            "Files from these devices are saved in the folder above without asking for confirmation or a PIN.",
         ))
         .build();
     let add = gtk::Button::builder()
@@ -264,8 +264,8 @@ fn fill(dialog: &adw::PreferencesDialog, s: Value) {
     port.add_suffix(&port_label);
     advanced.add(&port);
     let subnet = adw::SwitchRow::builder()
-        .title(tr("Also Search Address by Address"))
-        .subtitle(tr("If the network blocks automatic discovery"))
+        .title(tr("Scan Every Address on the Network"))
+        .subtitle(tr("Use this if the network blocks automatic discovery"))
         .active(s["scanSubnet"] == true)
         .build();
     {
@@ -308,7 +308,7 @@ fn show_trusted(
             .build();
         if let Some(a) = f["address"].as_str() {
             row.set_subtitle(
-                &tr("{address}, added by hand").replace("{address}", a.trim_end_matches(":53317")),
+                &tr("{address}, added manually").replace("{address}", a.trim_end_matches(":53317")),
             );
         }
         row.add_prefix(&gtk::Image::from_icon_name("xshare-desktop-symbolic"));

@@ -1,4 +1,7 @@
 # Run as root in a XeeonOS virtual machine with the extension on
 # (tools/ext/boot-check.sh of the XeeonOS repository). Fails on the first command that fails.
-distrobox version
+# distrobox 2.0 (Go rewrite, snapshot 2026/12/27) has no "version" command;
+# --version works in 1.x and 2.x. The old separate commands are still there.
+distrobox --version
+distrobox-create --help >/dev/null
 podman info --format 'runtime {{.Host.OCIRuntime.Name}}, storage {{.Store.GraphDriverName}}'

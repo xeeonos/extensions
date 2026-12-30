@@ -223,7 +223,7 @@ impl Text {
         self.tr("Waiting for {peer}").replace("{peer}", peer)
     }
     pub fn waiting_body(&self, n: usize, size: &str) -> String {
-        self.tr("{files} · they need to accept on their device")
+        self.tr("{files} · waiting for confirmation on the other device")
             .replace("{files}", &self.files(n, size))
     }
     pub fn sending_to(&self, peer: &str) -> String {
