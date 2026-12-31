@@ -110,6 +110,7 @@ jobs:
           BEFORE: ${{ github.event.before }}
           PR_BASE: ${{ github.event.pull_request.base.sha }}
           PR_BASE_REF: ${{ github.base_ref }}
+          NEXT_STABLE: ${{ contains(github.event.pull_request.labels.*.name, 'next-stable') }}
         run: |
           case $EVENT in
             workflow_dispatch)
@@ -123,6 +124,10 @@ jobs:
             pull_request)
               channel=$PR_BASE_REF
               [[ $channel =~ ^(testing|stable)$ ]] || channel=testing
+              # Label next-stable: the extensions of the next stable version,
+              # which can need what only that version has. They are built and
+              # tested on the newest testing build, the one it is made from.
+              [[ $NEXT_STABLE == true ]] && channel=testing
               ref=$GITHUB_SHA publish=no
               tools/plan.sh "$channel" "" "" "$PR_BASE" HEAD > plan.txt ;;
           esac
